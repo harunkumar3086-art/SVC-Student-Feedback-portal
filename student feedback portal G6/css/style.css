@@ -1,0 +1,117 @@
+/* ===== General Styles ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Main Content ===== */
+main {
+  max-width: 600px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+/* ===== Form ===== */
+form label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+form button:hover {
+  background-color: #45a049;
+}
+
+/* ===== Button Links ===== */
+a.btn {
+  display: inline-block;
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+a.btn:hover {
+  background-color: #45a049;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  margin: 20px 0;
+  color: #555;
+}
+
+/* Style for the main content */
+main {
+  max-width: 800px;           /* limits width on large screens */
+  margin: 30px auto;          /* centers main block horizontally with top/bottom space */
+  padding: 20px;
+  background-color: #f9f9f9;  /* light background */
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2); /* subtle shadow for depth */
+}
+
+/* Style the embedded Google Form */
+.form-container iframe {
+  width: 100%;              /* make iframe full width of container */
+  height: 700px;            /* adjust height to fit form */
+  border: 2px solid #4CAF50; /* green border for a nice look */
+  border-radius: 8px;       /* rounded corners */
+}
+
+
